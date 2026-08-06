@@ -183,3 +183,39 @@ body {
     transition: none;
   }
 }
+
+/* ---------- Sites table (static Lwala list) ---------- */
+.sites-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+  color: var(--color-ink);
+}
+.sites-table thead th {
+  background: #0f8b86;
+  color: #fff;
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+.sites-table tbody td {
+  padding: 12px 14px;
+  border-top: 1px solid var(--color-line);
+  vertical-align: middle;
+}
+.sites-table tbody tr:nth-child(even) {
+  background: #fffaf6;
+}
+.sites-table tbody tr:hover {
+  background: rgba(15,139,134,0.03);
+}
+.sites-table th:nth-child(3),
+.sites-table td:nth-child(3) {
+  min-width: 260px;
+}
+.sites-table th:nth-child(4),
+.sites-table td:nth-child(4) {
+  min-width: 300px;
+}
